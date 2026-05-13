@@ -115,7 +115,7 @@ function App() {
     </a>
 
     <a
-      href="https://linkedin.com/"
+      href="https://www.linkedin.com/in/reshu-gusain-7ba03928b/"
       target="_blank"
       style={{
         textDecoration: "none",
